@@ -319,4 +319,4 @@ migration; `pnpm db:migrate` applies it. During development prefer
 `legacy/` contains the pre-monorepo prototype (an Express server and the
 `@reclaimr/types` package). It is excluded from the workspace, ESLint,
 Prettier, and Turbo; its domain types are good source material for migrating
-into `@reclaimr/shared` over time.
+into `@reclaimr/shared` over time.  This is a readme file.
